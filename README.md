@@ -1,16 +1,14 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm choijiheon41
 
-<!--
-**choijiheon41/choijiheon41** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer working mostly in choijiheon41.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building and documenting small projects.
+
+<img src="https://streak-stats.demolab.com?user=choijiheon41&theme=github_dark&hide_border=true" height="150" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=choijiheon41&show_icons=true&hide_title=true&theme=github_dark" height="150" />
+
+![Profile views](https://komarev.com/ghpvc/?username=choijiheon41&color=3178C6)
